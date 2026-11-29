@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; media-src 'self'; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline'; connect-src 'self' https://formsubmit.co; form-action 'self' https://formsubmit.co; base-uri 'self'; frame-ancestors 'none'">
+<meta name="robots" content="noindex, nofollow">
+<title>Vona Electric Inc. | Electrician in Wellesley — Kitchener-Waterloo, Cambridge &amp; Guelph</title>
+<meta name="description" content="Vona Electric Inc. of Wellesley, Ontario: fully insured, ECRA/ESA licensed electrical contractor for residential and commercial projects, panel changes, service upgrades and lighting. Free estimates. Call 519-500-9176.">
+<style>
+*{box-sizing:border-box}
+:root{--paper:#f4f6f8;--ink:#10151b;--mut:#4a5561;--blue:#0b6bff;--blued:#0753c7;--panel:#12181f;--panel2:#1a222c;--line:#d7dee5;--card:#ffffff}
+body{margin:0;font-family:system-ui,Arial,sans-serif;background:var(--paper);color:var(--ink)}
+h1,h2,h3{font-family:"Arial Narrow",system-ui,Arial,sans-serif;letter-spacing:.2px}
+.mono{font-family:ui-monospace,"SF Mono",Menlo,Consolas,monospace}
+a{color:var(--blued)}
+#intro{position:fixed;inset:0;background:var(--panel);color:#fff;display:flex;align-items:center;justify-content:center;z-index:60;transition:opacity .35s}
+.intro-in{text-align:center;padding:20px;max-width:520px}
+.intro-mark{font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--blue);font-size:14px;letter-spacing:3px;margin:0 0 10px}
+.intro-name{font-size:clamp(34px,7vw,52px);margin:0 0 6px;font-weight:800;text-transform:uppercase}
+.intro-tag{margin:0 0 22px;color:#c3cedb;font-size:17px}
+#introSkip{border:0;padding:12px 26px;font-weight:700;cursor:pointer;background:var(--blue);color:#fff;font-size:16px;border-radius:4px}
+.topbar{background:var(--panel);color:#fff;padding:12px 20px;display:flex;align-items:center;gap:14px;flex-wrap:wrap;border-bottom:4px solid var(--blue)}
+.wordmark{color:#fff;text-decoration:none;font-weight:800;font-size:22px;text-transform:uppercase;letter-spacing:1px;line-height:1}
+.wordmark span{color:var(--blue)}
+.wordmark small{display:block;font-family:ui-monospace,Menlo,Consolas,monospace;font-weight:400;font-size:10.5px;letter-spacing:2.5px;color:#9fb0c3;margin-top:3px;text-transform:uppercase}
+.topbar .tphone{margin-left:auto;font-size:20px;font-weight:800;color:#fff;text-decoration:none;white-space:nowrap}
+.topbar .lang{color:#fff;font-weight:700;text-decoration:none;border:2px solid var(--blue);padding:6px 14px;border-radius:4px}
+.hero{position:relative;background:var(--panel);color:#fff;overflow:hidden}
+.hero img.bg{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.52}
+.hero-in{position:relative;max-width:1080px;margin:0 auto;padding:64px 20px 58px}
+.hero .kick{font-family:ui-monospace,Menlo,Consolas,monospace;color:#8fc2ff;letter-spacing:2.5px;text-transform:uppercase;font-size:13px;margin:0}
+.hero h1{font-size:clamp(42px,7vw,76px);line-height:.98;margin:14px 0 16px;font-weight:800;text-transform:uppercase;max-width:700px}
+.hero p.lede{font-size:19px;line-height:1.6;margin:0 0 22px;max-width:590px;color:#e6edf5}
+.ctas{display:flex;flex-wrap:wrap;gap:10px}
+.ctas a{padding:14px 22px;font-weight:800;text-decoration:none;border-radius:4px;font-size:17px}
+.cta-call{background:var(--blue);color:#fff}.cta-form{background:#fff;color:var(--ink)}
+.spec{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:26px;font-family:ui-monospace,Menlo,Consolas,monospace;font-size:13.5px;color:#c3cedb}
+.spec b{color:#fff}
+main{max-width:1080px;margin:0 auto;padding:0 20px 34px}
+.seclabel{font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--blued);letter-spacing:2.5px;text-transform:uppercase;font-size:13px;margin:40px 0 4px}
+h2.sec{font-size:clamp(28px,4.4vw,40px);margin:4px 0 12px;line-height:1.1;text-transform:uppercase}
+.picker{background:var(--panel);color:#e6edf5;padding:24px;border-radius:6px;margin-top:6px}
+.picker p{line-height:1.6;margin:0 0 16px;font-size:17px;color:#c3cedb}
+.pickgrid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.pickgrid button{cursor:pointer;text-align:left;border:2px solid #33404e;background:var(--panel2);color:#fff;padding:15px 14px;font-size:17px;font-weight:700;border-radius:4px;font-family:inherit}
+.pickgrid button small{display:block;font-weight:500;font-size:14px;color:#9fb0c3;margin-top:4px;line-height:1.45}
+.pickgrid button.on{border-color:var(--blue);background:#0d2c56}
+.panel{margin-top:14px;background:#0d1420;border-left:5px solid var(--blue);padding:14px 16px;font-size:16px;line-height:1.6;color:#dbe6f2}
+.panel a{color:#8fc2ff;font-weight:700}
+.board{background:var(--panel);border-radius:6px;padding:10px 22px 16px;margin-top:6px}
+.brow{display:grid;grid-template-columns:52px 1fr;gap:16px;padding:18px 0;border-bottom:1px solid #2a3542;color:#e6edf5}
+.brow:last-child{border-bottom:0}
+.brow .no{font-family:ui-monospace,Menlo,Consolas,monospace;color:var(--blue);font-size:15px;padding-top:5px}
+.brow h3{margin:0 0 6px;font-size:22px;color:#fff;text-transform:uppercase}
+.brow p{margin:0;line-height:1.6;color:#b9c6d4;font-size:16px}
+.work{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin-top:6px}
+.work figure{margin:0;background:var(--card);border:1px solid var(--line);border-radius:4px;overflow:hidden}
+.work img{width:100%;height:190px;object-fit:cover;display:block}
+.work figcaption{padding:10px 12px;font-size:14px;line-height:1.5;color:var(--mut)}
+.about{display:grid;grid-template-columns:1.35fr .85fr;gap:28px;align-items:start}
+.about p{line-height:1.65;color:#232c35;font-size:17px;margin:0 0 12px}
+.about figure{margin:0}
+.about figure img{width:100%;display:block;border-radius:4px}
+.about figcaption{font-size:14px;color:var(--mut);padding-top:8px;line-height:1.45}
+.quotes{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:6px}
+.quote{background:var(--card);border:1px solid var(--line);border-top:5px solid var(--blue);padding:20px;margin:0}
+.quote p{font-size:17.5px;line-height:1.55;margin:0 0 10px}
+.quote cite{color:var(--blued);font-style:normal;font-weight:700;font-size:14.5px}
+.faq details{background:var(--card);border:1px solid var(--line);border-left:4px solid var(--blue);padding:12px 14px;margin:0 0 8px}
+.faq summary{font-weight:700;cursor:pointer;font-size:17px}
+.faq p{line-height:1.6;color:#232c35}
+.reqform{background:var(--card);border:1.5px solid var(--ink);padding:22px;margin-top:8px;border-radius:4px}
+.reqform h2{margin-top:0}
+.reqform p{line-height:1.6;color:#232c35}
+.reqform label{display:block;margin:12px 0 4px;font-weight:600}
+.reqform input,.reqform select,.reqform textarea{width:100%;padding:11px;border:1px solid #b4bfca;border-radius:4px;font-size:16px;background:#fff}
+.sendbtn{margin-top:16px;border:0;border-radius:4px;padding:13px 26px;font-weight:800;cursor:pointer;background:var(--blue);color:#fff;font-size:16px}
+.priv{font-size:13px;color:var(--mut)}
+footer{padding:26px 20px 96px;color:var(--mut);font-size:14px;line-height:1.65;max-width:1080px;margin:0 auto}
+footer a{color:var(--blued)}
+.callbar{position:fixed;left:0;right:0;bottom:0;background:var(--blue);text-align:center;z-index:25}
+.callbar a{display:block;color:#fff;font-weight:800;text-decoration:none;padding:14px;font-size:17px}
+@media(max-width:760px){
+.pickgrid{grid-template-columns:1fr}.work{grid-template-columns:1fr 1fr}.about{grid-template-columns:1fr}.quotes{grid-template-columns:1fr}
+.hero-in{padding:44px 16px 40px}main{padding:0 16px 24px}
+.topbar .tphone{font-size:18px;margin-left:0}
+.brow{grid-template-columns:38px 1fr}
+}
+@media(prefers-reduced-motion:reduce){#intro{transition:none}}
+</style>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Electrician", "name": "Vona Electric Inc.", "telephone": "519-500-9176", "email": "vonavolts@gmail.com", "url": "https://www.vonaelectric.com/", "description": "Fully insured ECRA/ESA licensed electrical contractor in Wellesley, Ontario, serving Kitchener-Waterloo, Cambridge, Guelph and surrounding areas.", "address": {"@type": "PostalAddress", "streetAddress": "147 Ferris Drive", "addressLocality": "Wellesley", "addressRegion": "ON", "postalCode": "N0B 2T0", "addressCountry": "CA"}, "areaServed": ["Kitchener-Waterloo", "Cambridge", "Guelph", "Wellesley"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "What services does Vona Electric offer?", "acceptedAnswer": {"@type": "Answer", "text": "Residential and commercial projects, service upgrades, service calls, panel changes, changing out devices from aluminum wiring to copper wiring, basement and kitchen renovations, cottages, sunrooms, additions, and various types of lighting installations and applications."}}, {"@type": "Question", "name": "Is Vona Electric licensed and insured?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Vona Electric Inc. describes itself on its own website as a fully insured ECRA/ESA Licensed Electrical Contractor, ECRA/ESA #7010370."}}, {"@type": "Question", "name": "Which areas does Vona Electric serve?", "acceptedAnswer": {"@type": "Answer", "text": "Vona Electric is based at 147 Ferris Drive in Wellesley, Ontario, and serves Kitchener-Waterloo, Cambridge, Guelph and surrounding areas."}}, {"@type": "Question", "name": "Does Vona Electric offer free estimates?", "acceptedAnswer": {"@type": "Answer", "text": "Yes. Free estimates are listed on the services page of Vona Electric's own website."}}, {"@type": "Question", "name": "How do I reach Vona Electric?", "acceptedAnswer": {"@type": "Answer", "text": "Call 519-500-9176 or email vonavolts@gmail.com."}}]}</script>
+</head>
+<body>
+<div id="intro" role="dialog" aria-label="Vona Electric Inc.">
+  <div class="intro-in">
+    <p class="intro-mark">ECRA/ESA #7010370 · WELLESLEY, ON</p>
+    <p class="intro-name">Vona Electric</p>
+    <p class="intro-tag">Electricity. My Passion. — the line Vona Electric runs under its own name.</p>
+    <button id="introSkip" type="button">Skip intro</button>
+  </div>
+</div>
+<script>
+(function(){var k='intro_seen_vona-electric',o=document.getElementById('intro');
+function hide(){o.style.opacity='0';setTimeout(function(){o.style.display='none'},350);try{sessionStorage.setItem(k,'1')}catch(e){}}
+try{if(sessionStorage.getItem(k)){o.style.display='none';return}}catch(e){}
+document.getElementById('introSkip').addEventListener('click',hide);
+setTimeout(hide,3400);})();
+</script>
+<header class="topbar">
+  <a class="wordmark" href="./">Vona <span>Electric</span><small>Inc. · Wellesley, Ontario</small></a>
+  <a class="tphone" href="tel:+15195009176">519-500-9176</a>
+  <a class="lang" href="fr/" hreflang="fr">FR</a>
+</header>
+
+<section class="hero">
+  <img class="bg" src="assets/hero.jpg" alt="A finished basement recreation room wired by Vona Electric, with three pendant lights over a pool table, pot lights and wall sconces, from Vona Electric's own website gallery">
+  <div class="hero-in">
+    <p class="kick">Wellesley · Kitchener-Waterloo · Cambridge · Guelph</p>
+    <h1>Electricity. My Passion.</h1>
+    <p class="lede">That is the line on Vona Electric's own door, and the work backs it up: a fully insured, ECRA/ESA licensed electrical contractor taking on projects large and small, residential and commercial, with a stated mission of 100% customer satisfaction at the end of each project.</p>
+    <div class="ctas"><a class="cta-call" href="tel:+15195009176">Call 519-500-9176</a><a class="cta-form" href="#request">Request a free estimate</a></div>
+    <div class="spec"><span>LICENCE <b>ECRA/ESA #7010370</b></span><span>STATUS <b>Fully insured</b></span><span>ESTIMATES <b>Free</b></span><span>BASE <b>147 Ferris Dr, Wellesley</b></span></div>
+  </div>
+</section>
+
+<main>
+<p class="seclabel">Start here · the problem picker</p>
+<h2 class="sec">What's going on at your place?</h2>
+<section class="picker" id="picker">
+  <p>Pick the problem that sounds like yours. Each one is wired to a service Vona Electric actually lists on its own site, and your pick sets up the request form at the bottom of this page.</p>
+  <div class="pickgrid" id="pickGrid">
+    <button type="button" data-key="dead">Dead outlets or no power<small>Part of the house went dark, or outlets stopped working.</small></button>
+    <button type="button" data-key="panel">Panel or service upgrade<small>An older panel, or not enough capacity for what you run now.</small></button>
+    <button type="button" data-key="reno">Renovation wiring<small>A kitchen or basement renovation, an addition, a sunroom or a cottage.</small></button>
+    <button type="button" data-key="lighting">New lighting<small>Pot lights, pendants, under-cabinet lighting and other lighting work.</small></button>
+    <button type="button" data-key="aluminum">Aluminum wiring devices<small>Changing out devices from aluminum wiring to copper wiring.</small></button>
+  </div>
+  <div class="panel" id="panel">No pick yet. If something is sparking, hot, or smells like burning, skip the picker and call <a href="tel:+15195009176">519-500-9176</a> now.</div>
+</section>
+
+<p class="seclabel">The panel · every circuit on their own services page</p>
+<h2 class="sec">On the board</h2>
+<section class="board">
+  <div class="brow"><div class="no">C-01</div><div><h3>Residential &amp; commercial projects</h3><p>The two main breakers. Vona Electric takes on residential projects and commercial projects, large or small, including service calls when something stops working.</p></div></div>
+  <div class="brow"><div class="no">C-02</div><div><h3>Panel changes &amp; service upgrades</h3><p>Panel changes and service upgrades for homes that have outgrown the panel they were built with.</p></div></div>
+  <div class="brow"><div class="no">C-03</div><div><h3>Aluminum to copper devices</h3><p>Changing out devices from aluminum wiring to copper wiring, listed on Vona's services page in exactly those words.</p></div></div>
+  <div class="brow"><div class="no">C-04</div><div><h3>Renovations, additions &amp; cottages</h3><p>Basement renovations, kitchen renovations, cottages, sunrooms and additions: the wiring that goes inside a renovation, done by the electrician.</p></div></div>
+  <div class="brow"><div class="no">C-05</div><div><h3>Lighting installations</h3><p>Various types of lighting installations and applications. The gallery below is Vona's own work: pot lights, pendants and under-cabinet lighting in finished rooms.</p></div></div>
+</section>
+
+<p class="seclabel">Proof · photos from Vona Electric's own gallery</p>
+<h2 class="sec">Finished rooms, real jobs</h2>
+<section class="work">
+  <figure><img src="assets/work-kitchen.jpg" alt="A white kitchen with pot lights and under-cabinet lighting installed by Vona Electric, from their own website gallery"><figcaption>A kitchen finished with pot lights and under-cabinet lighting.</figcaption></figure>
+  <figure><img src="assets/work-condo.jpg" alt="A condominium kitchen with recessed pot lights installed by Vona Electric, from their own website gallery"><figcaption>Pot lights through a condominium kitchen.</figcaption></figure>
+  <figure><img src="assets/work-basement.jpg" alt="A long finished basement lit by rows of pot lights installed by Vona Electric, from their own website gallery"><figcaption>A basement renovation lit end to end with pot lights.</figcaption></figure>
+  <figure><img src="assets/work-exterior.jpg" alt="An exterior wall light and conduit run on a brick wall, installed by Vona Electric, from their own website gallery"><figcaption>Exterior work: a lit wall fixture on a conduit run.</figcaption></figure>
+</section>
+
+<p class="seclabel">The company · as it describes itself</p>
+<h2 class="sec">Independent, local, licensed</h2>
+<section class="about">
+  <div>
+    <p>Vona Electric Inc. is an independently run local business based at 147 Ferris Drive in Wellesley, serving Kitchener-Waterloo, Cambridge, Guelph and surrounding areas.</p>
+    <p>In its own words, Vona is a fully insured ECRA/ESA Licensed Electrical Contractor (ECRA/ESA #7010370) that provides a variety of electrical services tailored to everyone's needs, and aims for 100% customer satisfaction at the end of each project.</p>
+    <p>Free estimates are listed right on the services page. Call <a href="tel:+15195009176">519-500-9176</a> or email <a href="mailto:vonavolts@gmail.com">vonavolts@gmail.com</a>.</p>
+  </div>
+  <figure><img src="assets/hero.jpg" alt="The same Vona Electric basement project shown at the top of this page: pendant lights over a pool table, pot lights, sconces and a lit fireplace"><figcaption>The basement at the top of this page is Vona's own gallery photo: pendants over the pool table, pot lights, sconces, and a fireplace feature.</figcaption></figure>
+</section>
+
+<p class="seclabel">In their customers' words · from Vona's own testimonials page</p>
+<h2 class="sec">What the comments say</h2>
+<section class="quotes">
+  <blockquote class="quote">
+    <p>&ldquo;I just had some work done at my place by Stefano. He is extremely professional and explains what needs to be done. I highly recommend Vona Electric and I will be using them again in the spring.&rdquo;</p>
+    <cite>Chris Eaton — December 2024, Vona Electric testimonials page</cite>
+  </blockquote>
+  <blockquote class="quote">
+    <p>&ldquo;Changing all the lighting as per his suggestion has reduced our electrical bills in half... a tremendous saving in a building this size.&rdquo;</p>
+    <cite>Cal Petty, Condo Board President — on the LED changeover at a 24-unit Cambridge condominium, Vona Electric testimonials page</cite>
+  </blockquote>
+</section>
+
+<p class="seclabel">Asked often</p>
+<h2 class="sec">Questions, answered</h2>
+<section class="faq">
+  <details><summary>What services does Vona Electric offer?</summary><p>Residential and commercial projects, service upgrades, service calls, panel changes, changing out devices from aluminum wiring to copper wiring, basement and kitchen renovations, cottages, sunrooms, additions, and various types of lighting installations and applications.</p></details>
+  <details><summary>Is Vona Electric licensed and insured?</summary><p>Yes. Vona Electric Inc. describes itself on its own website as a fully insured ECRA/ESA Licensed Electrical Contractor, ECRA/ESA #7010370.</p></details>
+  <details><summary>Which areas does Vona Electric serve?</summary><p>Vona Electric is based at 147 Ferris Drive in Wellesley, Ontario, and serves Kitchener-Waterloo, Cambridge, Guelph and surrounding areas.</p></details>
+  <details><summary>Does Vona Electric offer free estimates?</summary><p>Yes. Free estimates are listed on the services page of Vona Electric's own website.</p></details>
+  <details><summary>How do I reach Vona Electric?</summary><p>Call <a href="tel:+15195009176">519-500-9176</a> or email vonavolts@gmail.com.</p></details>
+</section>
+
+<p class="seclabel">Last circuit · send the request</p>
+<section class="reqform" id="request">
+  <h2 class="sec">Request a free estimate</h2>
+  <p>Tell Vona Electric what you need. Prefer to talk? Call <a href="tel:+15195009176">519-500-9176</a>.</p>
+  <form action="https://formsubmit.co/vonavolts@gmail.com" method="POST">
+    <input type="hidden" name="_subject" value="Website request - Vona Electric preview">
+    <label for="f-name">Your name</label><input id="f-name" name="name" type="text" required autocomplete="name">
+    <label for="f-email">Email address</label><input id="f-email" name="email" type="email" required autocomplete="email">
+    <label for="f-phone">Phone number</label><input id="f-phone" name="phone" type="tel" autocomplete="tel">
+    <label for="f-svc">What do you need?</label>
+    <select id="f-svc" name="service">
+      <option>Service call</option><option>Panel change or service upgrade</option><option>Residential project</option><option>Commercial project</option><option>Aluminum to copper device change-out</option><option>Basement or kitchen renovation</option><option>Cottage, sunroom or addition</option><option>Lighting installation</option><option>Other</option>
+    </select>
+    <label for="f-msg">Message</label><textarea id="f-msg" name="message" rows="4"></textarea>
+    <button class="sendbtn" type="submit">Send request</button>
+    <p class="priv">Your details go only to Vona Electric Inc. at vonavolts@gmail.com so they can reply to your request. Nothing is sold or shared.</p>
+  </form>
+</section>
+</main>
+<footer>
+  <p>Vona Electric Inc. · 147 Ferris Drive, Wellesley, ON N0B 2T0 · <a href="tel:+15195009176">519-500-9176</a> · vonavolts@gmail.com · ECRA/ESA #7010370</p>
+  <p>Photos on this page are Vona Electric's own, taken from the gallery on vonaelectric.com. Vona Electric publishes no business hours on its own website, so none are shown here.</p>
+  <p>© <span data-year>2026</span> Vona Electric Inc. All rights reserved.</p>
+  <p><a href="https://web.danbenoit.com" target="_blank" rel="noopener">Website created and hosted by Dan Benoit Web</a></p>
+</footer>
+<div class="callbar"><a href="tel:+15195009176">Tap to call 519-500-9176</a></div>
+<script>
+(function(){
+var notes={
+"dead":{svc:"Service call",text:"Dead outlets and lost power are service-call work, and service calls are on Vona Electric's own services list. The form below is set to Service call."},
+"panel":{svc:"Panel change or service upgrade",text:"Panel changes and service upgrades are both listed services at Vona Electric. The form below is set to Panel change or service upgrade."},
+"reno":{svc:"Basement or kitchen renovation",text:"Vona Electric wires basement renovations, kitchen renovations, cottages, sunrooms and additions. The form below is set to Basement or kitchen renovation; mention your project type in the message."},
+"lighting":{svc:"Lighting installation",text:"Lighting is a headline service at Vona: various types of lighting installations and applications, including the pot lights and pendants in the gallery on this page. The form below is set to Lighting installation."},
+"aluminum":{svc:"Aluminum to copper device change-out",text:"Changing out devices from aluminum wiring to copper wiring is listed on Vona's services page in exactly those words. The form below is set to Aluminum to copper device change-out."}
+};
+var grid=document.getElementById('pickGrid'),panel=document.getElementById('panel'),sel=document.getElementById('f-svc'),msg=document.getElementById('f-msg');
+grid.querySelectorAll('button').forEach(function(b){b.addEventListener('click',function(){
+grid.querySelectorAll('button').forEach(function(x){x.classList.remove('on')});b.classList.add('on');
+var n=notes[b.getAttribute('data-key')];sel.value=n.svc;
+panel.innerHTML=n.text+' In a hurry? Call <a href="tel:+15195009176">519-500-9176</a>.';
+msg.value='Problem picker: '+b.childNodes[0].textContent.trim()+'. ';
+});});
+})();
+</script>
+<script>document.querySelectorAll('[data-year]').forEach(function(e){e.textContent=new Date().getFullYear()});</script>
+</body>
+</html>
